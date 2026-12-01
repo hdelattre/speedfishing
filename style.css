@@ -163,6 +163,8 @@ summary { cursor: pointer; padding: 14px 0; }
 #more-history { font-size: 14px; text-decoration: underline; text-underline-offset: 3px; }
 #error { margin-bottom: 20px; color: var(--red); }
 footer { padding: 18px 0; color: var(--muted); font-size: 12px; }
+footer details { border: 0; }
+footer summary { width: fit-content; padding: 6px 0; }
 @media (prefers-color-scheme: dark) {
   :root {
     color-scheme: dark;
